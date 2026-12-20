@@ -1,0 +1,7 @@
+AGENTS.md
+sync_data.py
+mo-web-efb.sh
+__pycache__/
+*.pyc
+*.bak
+.DS_Store

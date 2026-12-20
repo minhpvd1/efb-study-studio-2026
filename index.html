@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="milk-tea" data-font="sans" data-layout="medium" data-density="normal" data-sticky-header="on">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>EFB · Study Studio (Dec 2026)</title>
+  <link rel="icon" type="image/png" href="assets/themes/brand.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261220efb2" />
+</head>
+<body>
+  <!-- Warm Amber Blue-Light Filter Veil -->
+  <div id="warmth-veil" class="warmth-veil" aria-hidden="true"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar" role="banner">
+    <div class="topbar-left">
+      <div class="brand-mark" title="English for Business — Study Studio Dec 2026">
+        <img class="brand-logo-img" width="28" height="28" src="assets/themes/brand.png" alt="" />
+        <div class="brand-text">
+          <span class="brand-name">EFB · Study Studio 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <nav id="main-tabs" class="main-tabs" aria-label="Phân hệ ôn thi EFB Dec 2026">
+      <button type="button" class="nav-tab active" data-tab="dashboard"><img class="ic" width="18" height="18" src="assets/nav/dashboard.png" alt="" />Tổng quan</button>
+      <button type="button" class="nav-tab" data-tab="vocab"><img class="ic" width="18" height="18" src="assets/nav/vocab.png" alt="" />Từ vựng</button>
+      <button type="button" class="nav-tab" data-tab="reading"><img class="ic" width="18" height="18" src="assets/nav/part2.png" alt="" />Đọc hiểu (5 bài)</button>
+      <button type="button" class="nav-tab" data-tab="writing"><img class="ic" width="18" height="18" src="assets/nav/part3.png" alt="" />Viết · CV &amp; Plan</button>
+      <button type="button" class="nav-tab" data-tab="mock"><img class="ic" width="18" height="18" src="assets/nav/mock.png" alt="" />3 Đề Thi Thử</button>
+      <button type="button" class="nav-tab" data-tab="wrong"><img class="ic" width="18" height="18" src="assets/nav/wrong.png" alt="" />Sổ Lỗi Sai</button>
+    </nav>
+
+    <div class="topbar-right">
+      <div id="global-progress-pill" class="progress-pill" title="Tiến độ tổng thể">
+        <img class="ic-sm" width="15" height="15" src="assets/themes/grad_cap.png" alt="" />
+        <span id="progress-pill-text">0% sẵn sàng</span>
+      </div>
+
+      <button type="button" id="btn-sticky-toggle" class="pill-btn active" title="Bật/tắt cố định thanh menu khi lướt xuống">
+        <img class="ic" width="18" height="18" src="assets/ui/pin.png" alt="Ghim" />
+      </button>
+
+      <button type="button" id="btn-chill-toggle" class="pill-btn" title="Chế độ hiển thị gọn (tối ưu chia đôi màn hình)">
+        <img class="ic-sm" width="15" height="15" src="assets/actions/compact.png" alt="" />Gọn
+      </button>
+
+      <button type="button" id="btn-layout-cycle" class="pill-btn" title="Đổi bố cục màn hình: Nhỏ / Vừa / Lớn / Toàn màn">
+        <img class="ic-sm" width="15" height="15" src="assets/actions/expand.png" alt="" />Vừa
+      </button>
+
+      <div class="popover-anchor">
+        <button id="btn-appearance" class="pill-btn" title="Tùy chỉnh bảng màu, cỡ chữ &amp; lọc ánh sáng xanh" aria-expanded="false" aria-controls="appearance-popover">
+          <span>Aa</span>
+        </button>
+
+        <div id="appearance-popover" class="popover-panel" hidden role="dialog" aria-label="Tùy chỉnh giao diện dịu mắt">
+          <div class="pop-section">
+            <div class="pop-title">Bảng màu dịu mắt</div>
+            <div class="theme-grid" id="theme-grid">
+              <button type="button" class="theme-chip active" data-theme-val="milk-tea">
+                <img class="theme-icon-img" width="22" height="22" src="assets/themes/theme_warm.png" alt="" />
+                <span>Kem Ấm</span>
+              </button>
+              <button type="button" class="theme-chip" data-theme-val="parchment">
+                <img class="theme-icon-img" width="22" height="22" src="assets/themes/theme_beige.png" alt="" />
+                <span>Giấy Be</span>
+              </button>
+              <button type="button" class="theme-chip" data-theme-val="matcha">
+                <img class="theme-icon-img" width="22" height="22" src="assets/themes/theme_matcha.png" alt="" />
+                <span>Matcha Sữa</span>
+              </button>
+              <button type="button" class="theme-chip" data-theme-val="night-cocoa">
+                <img class="theme-icon-img" width="22" height="22" src="assets/themes/theme_night.png" alt="" />
+                <span>Trà Đêm</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="pop-section">
+            <div class="pop-title">Bố cục màn hình</div>
+            <div class="seg-control" id="layout-seg">
+              <button type="button" class="seg-btn" data-layout-val="compact">Nhỏ</button>
+              <button type="button" class="seg-btn active" data-layout-val="medium">Vừa</button>
+              <button type="button" class="seg-btn" data-layout-val="wide">Lớn</button>
+              <button type="button" class="seg-btn" data-layout-val="full">Toàn màn</button>
+            </div>
+          </div>
+
+          <div class="pop-section">
+            <div class="pop-title">Kiểu chữ đọc bài</div>
+            <div class="seg-control" id="font-seg">
+              <button type="button" class="seg-btn active" data-font-val="sans">Tròn Mềm (Sans)</button>
+              <button type="button" class="seg-btn" data-font-val="serif">Sách In (Serif)</button>
+            </div>
+          </div>
+
+          <div class="pop-section">
+            <div class="pop-row">
+              <span class="pop-title">Cỡ chữ</span>
+              <span id="font-size-val" class="pop-value">16.5px</span>
+            </div>
+            <div class="stepper-row">
+              <button type="button" id="btn-font-dec" class="step-btn">A−</button>
+              <input id="range-font-size" type="range" min="14" max="21" step="0.5" value="16.5" />
+              <button type="button" id="btn-font-inc" class="step-btn">A+</button>
+            </div>
+          </div>
+
+          <div class="pop-section">
+            <div class="pop-row">
+              <span class="pop-title">Lọc ánh sáng xanh (Hổ phách)</span>
+              <span id="warmth-val" class="pop-value">10%</span>
+            </div>
+            <input id="range-warmth" type="range" min="0" max="45" step="5" value="10" />
+          </div>
+
+          <div class="pop-section pop-actions">
+            <div style="display:flex;gap:8px;margin-bottom:8px;">
+              <button type="button" id="btn-export-json" class="step-btn" style="flex:1;">Xuất tiến độ JSON</button>
+              <button type="button" id="btn-import-json" class="step-btn" style="flex:1;">Nhập tiến độ JSON</button>
+            </div>
+            <input type="file" id="input-import-json" accept="application/json,.json" hidden />
+            <button type="button" id="btn-reset-progress" class="ghost-danger-btn"><img class="ic-sm" width="15" height="15" src="assets/actions/reset.png" alt="" />Đặt lại toàn bộ tiến độ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main id="app-main" class="app-main">
+    <!-- Rendered dynamically by app.js -->
+  </main>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+  <script src="data/efb-studio-data.js?v=20261220efb2"></script>
+  <script src="app.js?v=20261220efb2"></script>
+  <script src="translate-helper.js?v=20261220efb2"></script>
+</body>
+</html>
