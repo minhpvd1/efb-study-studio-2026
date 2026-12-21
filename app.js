@@ -1130,7 +1130,7 @@
       body = `
         <div class="efb-card">
           <div class="efb-between" style="margin-bottom:10px;">
-            <h3 style="margin:0;">1. Nguyên văn tiếng Anh (giữ đúng dấu cô sửa)</h3>
+            <h3 style="margin:0;">1. Nguyên văn tiếng Anh (chuẩn đề thi — bôi đen để dịch nhanh)</h3>
             <div class="efb-row">
               <button class="efb-btn ${ui.showTrans ? "primary" : ""}" id="tog-trans">${ui.showTrans ? "Đang bật" : "Đang tắt"} dịch Việt</button>
               <button class="efb-btn ${ui.showNotes ? "primary" : ""}" id="tog-notes">${ui.showNotes ? "Đang bật" : "Đang tắt"} ghi chú cô</button>
